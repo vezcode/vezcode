@@ -1,55 +1,33 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="hero-light.svg">
-  <img alt="Filip Kasperkiewicz — Founder and CEO of VEZ" src="hero-light.svg" width="100%">
-</picture>
+<a href="https://vezhq.com">
+  <img alt="Filip Kasperkiewicz – Developer, Founder and CEO of VEZ. Building software, products and infrastructure across the VEZ ecosystem. Bielsko-Biała, Poland." src="assets/hero-banner.png" width="100%">
+</a>
 
 <br>
 
 <p align="center">
-  Building software products, infrastructure and digital systems across the <strong>VEZ ecosystem</strong>.
+  <a href="https://vezhq.com"><img alt="Website: vezhq.com" src="assets/website-button.png" height="47"></a>
+  &nbsp;
+  <a href="https://x.com/vezcode"><img alt="X: @vezcode" src="assets/x-button.png" height="47"></a>
 </p>
+
+<br>
+
+<img alt="The VEZ ecosystem: VEZ, a technology ecosystem connecting products, tools, infrastructure and services; VEZvision, software and digital solutions designed around real business needs; VEZlabs, a testing ground for infrastructure, experiments and emerging technology." src="assets/ecosystem.png" width="100%">
 
 <p align="center">
   <a href="https://vezhq.com"><strong>VEZ</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://vezvision.com"><strong>VEZvision</strong></a>
+  <a href="https://github.com/vezvision"><strong>VEZvision</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://vezlabs.dev"><strong>VEZlabs</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://x.com/vezcode"><strong>X / @vezcode</strong></a>
+  <a href="https://github.com/vezlabs"><strong>VEZlabs</strong></a>
 </p>
 
 <br>
 
-### Currently building
+<img alt="What I work on: software, infrastructure, automation and applied AI." src="assets/focus.png" width="100%">
 
-<table>
-  <tr>
-    <td width="33%">
-      <strong>VEZ</strong><br><br>
-      Technology ecosystem connecting products, tools, infrastructure and services.
-    </td>
-    <td width="33%">
-      <strong>VEZvision</strong><br><br>
-      Software and digital solutions designed around real business needs.
-    </td>
-    <td width="33%">
-      <strong>VEZlabs</strong><br><br>
-      A testing ground for infrastructure, experiments and emerging technology.
-    </td>
-  </tr>
-</table>
+<br><br>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="focus-dark.svg">
-  <img alt="Focus areas: software, infrastructure, automation and applied AI" src="focus-dark.svg" width="100%">
-</picture>
-
-<br>
-
-<p align="center">
-  <sub>Filip Kasperkiewicz · @vezcode · Bielsko-Biała, Poland</sub>
-</p>
+<a href="https://x.com/vezcode">
+  <img alt="Let's talk. Products, infrastructure or an idea worth building: x.com/vezcode, vezhq.com. Bielsko-Biała, Poland." src="assets/closing.png" width="100%">
+</a>
