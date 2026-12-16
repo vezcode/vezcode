@@ -1,5 +1,5 @@
 <a href="https://vezhq.com">
-  <img alt="Filip Kasperkiewicz – Developer, Founder and CEO of VEZ. Building software, products and infrastructure across the VEZ ecosystem. Bielsko-Biała, Poland." src="assets/hero-banner.png" width="100%">
+  <img alt="Filip Kasperkiewicz – Developer, Founder and CEO of VEZ. Building software, products and infrastructure across the VEZ ecosystem. Portrait: a man at an IBM 704 computer. Bielsko-Biała, Poland." src="assets/hero-banner.png" width="100%">
 </a>
 
 <br>
