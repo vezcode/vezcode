@@ -5,9 +5,9 @@
 <br>
 
 <p align="center">
-  <a href="https://vezhq.com"><img alt="Website: vezhq.com" src="assets/website-button.png" height="47"></a>
+  <a href="https://vezhq.com"><img alt="Website: vezhq.com" src="assets/website-button.png" height="48"></a>
   &nbsp;
-  <a href="https://x.com/vezcode"><img alt="X: @vezcode" src="assets/x-button.png" height="47"></a>
+  <a href="https://x.com/vezcode"><img alt="X: @vezcode" src="assets/x-button.png" height="48"></a>
 </p>
 
 <br>
