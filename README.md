@@ -15,11 +15,11 @@
 <img alt="The VEZ ecosystem: VEZ, a technology ecosystem connecting products, tools, infrastructure and services; VEZvision, software and digital solutions designed around real business needs; VEZlabs, a testing ground for infrastructure, experiments and emerging technology." src="assets/ecosystem.png" width="100%">
 
 <p align="center">
-  <a href="https://vezhq.com"><strong>VEZ</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/vezvision"><strong>VEZvision</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/vezlabs"><strong>VEZlabs</strong></a>
+  <a href="https://vezhq.com"><img alt="VEZ – ecosystem" src="assets/vez-button.png" height="48"></a>
+  &nbsp;
+  <a href="https://github.com/vezvision"><img alt="VEZvision – digital studio" src="assets/vezvision-button.png" height="48"></a>
+  &nbsp;
+  <a href="https://github.com/vezlabs"><img alt="VEZlabs – laboratory" src="assets/vezlabs-button.png" height="48"></a>
 </p>
 
 <br>
